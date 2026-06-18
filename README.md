@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="images/flint-ai-wordmark.svg" alt="Flint AI" width="350">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/flint-ai-wordmark-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="images/flint-ai-wordmark.svg">
+  <img src="images/flint-ai-wordmark.svg" alt="Flint AI" width="350">
+</picture>
 
 [![PyPI version](https://img.shields.io/pypi/v/flintai-cli?color=A1C9D2&logo=pypi&logoColor=white)](https://pypi.org/project/flintai-cli/) [![Python](https://img.shields.io/badge/python-3.13+-A1C9D2?logo=python&logoColor=white)](https://www.python.org/downloads/) [![License](https://img.shields.io/github/license/sandbox-quantum/flintai-cli?color=1B1817&labelColor=555&logoColor=white)](https://github.com/sandbox-quantum/flintai-cli/blob/main/LICENSE) [![Documentation](https://img.shields.io/badge/docs-docs.flintai.dev-FF895E)](https://docs.flintai.dev) [![Website](https://img.shields.io/badge/website-flintai.dev-FF895E)](https://flintai.dev)
 
