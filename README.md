@@ -106,7 +106,7 @@ See our documentation to configure, scan and evaluate your agents:
   - [Understand scan results](https://docs.flintai.dev/scan/scan-results) — Interpret findings and severity scores
 - `flintai eval`
   - [Evaluate your own agent](https://docs.flintai.dev/eval/getting-started) — Configure and test your agent's behavior
-  - [Configuration](https://docs.flintai.dev/eval/getting-started) — In-depth documentation of our configuration
+  - [Configuration](https://docs.flintai.dev/eval/eval-configuration) — In-depth documentation of our configuration
   - [Understand eval results](https://docs.flintai.dev/eval/eval-results) — What the scores means and how to improve
 
 **Ship with confidence.** Validate behavior, catch risks, prove readiness.
@@ -172,8 +172,7 @@ The `flintai eval` command requires configuration. See [Configuration](https://d
 
 **Complete guides and reference:**
 - [Getting started](https://docs.flintai.dev)
-- [Scan command reference](https://docs.flintai.dev/scan/scan-command)
-- [Eval command reference](https://docs.flintai.dev/eval/eval-command)
+- [Command reference](https://docs.flintai.dev/reference/commands)
 - [Configuration](https://docs.flintai.dev/eval/eval-configuration)
 - [Environment variables](https://docs.flintai.dev/reference/env-vars)
 - [Built-in evaluations](https://docs.flintai.dev/reference/builtin-evaluations)
