@@ -33,6 +33,13 @@ One CLI to analyze agent code and runtime behavior, any framework.
 
 ### Step 1: Install Flint AI
 
+Using a virtual environment is recommended to avoid dependency conflicts:
+```bash
+python3.13 -m venv .venv
+source .venv/bin/activate
+```
+
+Install Flint AI CLI:
 ```bash
 pip install flintai-cli
 ```
